@@ -1,0 +1,38 @@
+[
+  {
+    "id": "CALL-001",
+    "title": "Double Credit Card Charge + Expired Password Reset (2 Issues)",
+    "customer_segment": "SMB Account",
+    "raw_text": "Agent: Thank you for calling support, how can I help you today?\nCustomer: Hi, I am really frustrated because I was charged twice on my credit card after the checkout page timed out yesterday.\nAgent: I am sorry to hear that, let me pull up your billing account.\nCustomer: Also, when I tried to reset my password this morning, the password reset email link expired immediately after I clicked it.\nAgent: Got it, I have logged both issues for our engineering team."
+  },
+  {
+    "id": "CALL-002",
+    "title": "PDF Export Failure on Large Analytics Report",
+    "customer_segment": "Enterprise",
+    "raw_text": "Agent: Hello, welcome to enterprise support!\nCustomer: Our finance team is blocked because exporting our large analytics report to PDF fails with a timeout every time we have over 1000 rows.\nAgent: Does CSV export still work for you?\nCustomer: Yes, CSV works fine, but the PDF report export is completely broken for our board meeting."
+  },
+  {
+    "id": "CALL-003",
+    "title": "iPhone Camera Crash & Offline Sync Freeze (Mobile App)",
+    "customer_segment": "Field Operations",
+    "raw_text": "Agent: Support desk speaking, what seems to be the problem?\nCustomer: Whenever our field technicians try to upload a receipt photo from the camera on iPhone, the iOS app crashes right away.\nCustomer: And on top of that, the mobile app freezes when syncing offline drafts once they get back online.\nAgent: Thank you for those exact details."
+  },
+  {
+    "id": "CALL-004",
+    "title": "Okta SSO Login Loop Blocking Enterprise Team",
+    "customer_segment": "Enterprise",
+    "raw_text": "Agent: Good afternoon, how can I help?\nCustomer: Our entire operations team cannot access the portal because Okta SSO login keeps looping back to the sign-in screen.\nAgent: Let me escalate this right away."
+  },
+  {
+    "id": "CALL-005",
+    "title": "No-Match Example #1 — Hardware Barcode Scanner Pairing",
+    "customer_segment": "Warehouse Ops",
+    "raw_text": "Agent: Hello, how can I assist you today?\nCustomer: We bought a Bluetooth Zebra warehouse barcode scanner and we would like native laser pairing support inside our desktop warehouse terminal.\nAgent: Thanks for letting us know, I will pass that along."
+  },
+  {
+    "id": "CALL-006",
+    "title": "No-Match Example #2 — Japanese Language Translation Request",
+    "customer_segment": "APAC Expansion",
+    "raw_text": "Agent: Welcome to support!\nCustomer: We are opening a new branch in Tokyo and would like full Japanese kanji localization for all employee onboarding guides.\nAgent: Understood, I will share this feedback with product."
+  }
+]

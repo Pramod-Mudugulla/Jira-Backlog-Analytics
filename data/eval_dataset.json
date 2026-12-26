@@ -1,0 +1,98 @@
+[
+  {
+    "id": "EVAL-01",
+    "issue_text": "I was charged twice on my credit card after the checkout page timed out.",
+    "product_area": "Billing & Payments",
+    "expected_keys": ["PAY-101"]
+  },
+  {
+    "id": "EVAL-02",
+    "issue_text": "Our downloaded monthly PDF invoice is missing our company VAT tax number.",
+    "product_area": "Billing & Payments",
+    "expected_keys": ["PAY-102"]
+  },
+  {
+    "id": "EVAL-03",
+    "issue_text": "I cancelled my subscription and got a refund, but the refund confirmation email receipt never arrived.",
+    "product_area": "Billing & Payments",
+    "expected_keys": ["PAY-103"]
+  },
+  {
+    "id": "EVAL-04",
+    "issue_text": "Upgrading to the annual plan fails with our saved corporate Visa credit card.",
+    "product_area": "Billing & Payments",
+    "expected_keys": ["PAY-104"]
+  },
+  {
+    "id": "EVAL-05",
+    "issue_text": "The password reset email link expires immediately when I click it.",
+    "product_area": "Authentication & Login",
+    "expected_keys": ["AUTH-201"]
+  },
+  {
+    "id": "EVAL-06",
+    "issue_text": "SMS two-factor OTP verification codes are delayed by more than five minutes.",
+    "product_area": "Authentication & Login",
+    "expected_keys": ["AUTH-202"]
+  },
+  {
+    "id": "EVAL-07",
+    "issue_text": "Okta SSO login loops back to the sign-in screen endlessly.",
+    "product_area": "Authentication & Login",
+    "expected_keys": ["AUTH-203"]
+  },
+  {
+    "id": "EVAL-08",
+    "issue_text": "The admin web portal session timeout logs active users out every 10 minutes.",
+    "product_area": "Authentication & Login",
+    "expected_keys": ["AUTH-204"]
+  },
+  {
+    "id": "EVAL-09",
+    "issue_text": "The iOS mobile app crashes immediately when uploading a receipt photo from the iPhone camera.",
+    "product_area": "Mobile App",
+    "expected_keys": ["MOB-301"]
+  },
+  {
+    "id": "EVAL-10",
+    "issue_text": "Mobile app freezes whenever it tries syncing offline drafts after reconnecting.",
+    "product_area": "Mobile App",
+    "expected_keys": ["MOB-303"]
+  },
+  {
+    "id": "EVAL-11",
+    "issue_text": "Exporting large analytics reports over 1000 rows to PDF fails with a timeout.",
+    "product_area": "Reporting & Exports",
+    "expected_keys": ["REP-401"]
+  },
+  {
+    "id": "EVAL-12",
+    "issue_text": "We want native Bluetooth pairing for Zebra warehouse laser barcode scanners.",
+    "product_area": "General",
+    "expected_keys": []
+  },
+  {
+    "id": "EVAL-13",
+    "issue_text": "Please translate all employee onboarding manuals into Japanese kanji for our Tokyo office.",
+    "product_area": "General",
+    "expected_keys": []
+  },
+  {
+    "id": "EVAL-14",
+    "issue_text": "Can you add an interactive 3D floorplan designer for retail store shelving?",
+    "product_area": "General",
+    "expected_keys": []
+  },
+  {
+    "id": "EVAL-15",
+    "issue_text": "Our fleet drivers need live satellite weather radar overlays for highway snowstorms.",
+    "product_area": "General",
+    "expected_keys": []
+  },
+  {
+    "id": "EVAL-16",
+    "issue_text": "We would like biometric fingerprint door lock integration for headquarters.",
+    "product_area": "General",
+    "expected_keys": []
+  }
+]

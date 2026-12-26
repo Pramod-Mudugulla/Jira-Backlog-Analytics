@@ -1,0 +1,164 @@
+[
+  {
+    "external_key": "PAY-101",
+    "summary": "Duplicate credit card charge after checkout timeout",
+    "description": "Customers are charged twice on their credit card when the checkout page times out and automatically retries the payment gateway request.",
+    "status": "Open",
+    "priority": "Critical",
+    "product_area": "Billing & Payments",
+    "labels": ["billing", "checkout", "duplicate-charge", "timeout"]
+  },
+  {
+    "external_key": "PAY-102",
+    "summary": "Monthly PDF invoice missing company VAT tax ID",
+    "description": "Enterprise customers report that downloaded monthly billing invoices do not show their saved VAT or tax registration number.",
+    "status": "In Progress",
+    "priority": "High",
+    "product_area": "Billing & Payments",
+    "labels": ["invoice", "vat", "billing", "pdf"]
+  },
+  {
+    "external_key": "PAY-103",
+    "summary": "Refund confirmation email not sent after subscription cancellation",
+    "description": "When a customer cancels their subscription and receives a refund, the confirmation receipt email is never delivered.",
+    "status": "Open",
+    "priority": "Medium",
+    "product_area": "Billing & Payments",
+    "labels": ["refund", "email", "subscription", "receipt"]
+  },
+  {
+    "external_key": "PAY-104",
+    "summary": "Annual plan upgrade fails with saved corporate Visa card",
+    "description": "Switching from monthly to annual subscription billing fails with a generic card declined error on corporate Visa cards.",
+    "status": "Open",
+    "priority": "High",
+    "product_area": "Billing & Payments",
+    "labels": ["subscription", "upgrade", "credit-card", "billing"]
+  },
+  {
+    "external_key": "PAY-105",
+    "summary": "Billing receipt shows wrong currency symbol for UK accounts",
+    "description": "UK customers charged in GBP see a USD dollar symbol on their billing history screen and email receipt.",
+    "status": "Closed",
+    "priority": "Low",
+    "product_area": "Billing & Payments",
+    "labels": ["currency", "receipt", "billing"]
+  },
+  {
+    "external_key": "AUTH-201",
+    "summary": "Password reset email link expires immediately",
+    "description": "Users requesting a password reset receive a link that shows an expired token error within seconds of clicking it.",
+    "status": "In Progress",
+    "priority": "High",
+    "product_area": "Authentication & Login",
+    "labels": ["password", "reset", "token", "login"]
+  },
+  {
+    "external_key": "AUTH-202",
+    "summary": "SMS two-factor OTP code delayed over 5 minutes",
+    "description": "Customers logging in with 2FA SMS verification receive one-time OTP codes too late, causing login attempts to fail.",
+    "status": "Open",
+    "priority": "Critical",
+    "product_area": "Authentication & Login",
+    "labels": ["2fa", "otp", "sms", "login"]
+  },
+  {
+    "external_key": "AUTH-203",
+    "summary": "Okta SSO login loops back to sign-in screen",
+    "description": "Enterprise teams authenticating via Okta SAML SSO are redirected in an infinite loop back to the login screen.",
+    "status": "Open",
+    "priority": "Critical",
+    "product_area": "Authentication & Login",
+    "labels": ["sso", "okta", "login", "redirect"]
+  },
+  {
+    "external_key": "AUTH-204",
+    "summary": "Admin web portal session timeout logs users out every 10 minutes",
+    "description": "Active users working inside the admin web portal get logged out abruptly due to an aggressive session timeout.",
+    "status": "Open",
+    "priority": "Medium",
+    "product_area": "Authentication & Login",
+    "labels": ["session", "timeout", "admin-portal"]
+  },
+  {
+    "external_key": "MOB-301",
+    "summary": "iOS app crashes when uploading receipt photo from camera",
+    "description": "Opening the camera on iPhone iOS 18 to attach a receipt photo causes the mobile app to crash immediately.",
+    "status": "Open",
+    "priority": "High",
+    "product_area": "Mobile App",
+    "labels": ["ios", "iphone", "crash", "camera", "mobile"]
+  },
+  {
+    "external_key": "MOB-302",
+    "summary": "Android push notifications arrive duplicated twice",
+    "description": "Android mobile app users receive every alert and push notification twice in their notification tray.",
+    "status": "Open",
+    "priority": "Low",
+    "product_area": "Mobile App",
+    "labels": ["android", "push-notification", "duplicate", "mobile"]
+  },
+  {
+    "external_key": "MOB-303",
+    "summary": "Mobile app freezes when syncing offline drafts on reconnect",
+    "description": "When an iOS or Android device regains internet connection, syncing saved offline drafts freezes the mobile app UI.",
+    "status": "In Progress",
+    "priority": "High",
+    "product_area": "Mobile App",
+    "labels": ["offline", "sync", "freeze", "mobile"]
+  },
+  {
+    "external_key": "MOB-304",
+    "summary": "Mobile app login timeout on slow cellular networks",
+    "description": "Users on 4G/LTE cellular connections experience a mobile app login timeout before authentication completes.",
+    "status": "Open",
+    "priority": "Medium",
+    "product_area": "Mobile App",
+    "labels": ["mobile", "login", "timeout", "network"]
+  },
+  {
+    "external_key": "REP-401",
+    "summary": "PDF report export fails on dashboards with over 1000 rows",
+    "description": "Exporting large analytics reports to PDF fails with a 504 server timeout while CSV export continues to work.",
+    "status": "Open",
+    "priority": "High",
+    "product_area": "Reporting & Exports",
+    "labels": ["pdf", "export", "report", "timeout"]
+  },
+  {
+    "external_key": "REP-402",
+    "summary": "CSV export drops leading zeros from customer postal codes",
+    "description": "Downloaded CSV reports strip leading zeros from zip and postal code columns when opened in spreadsheets.",
+    "status": "Open",
+    "priority": "Medium",
+    "product_area": "Reporting & Exports",
+    "labels": ["csv", "export", "postal-code", "formatting"]
+  },
+  {
+    "external_key": "REP-403",
+    "summary": "Scheduled weekly analytics email report ignores custom date filter",
+    "description": "Automated scheduled dashboard reports always send the last 7 days even when a custom quarterly date filter is saved.",
+    "status": "Open",
+    "priority": "Medium",
+    "product_area": "Reporting & Exports",
+    "labels": ["schedule", "report", "filter", "analytics"]
+  },
+  {
+    "external_key": "REP-404",
+    "summary": "Add dark mode color palette for executive dashboard charts",
+    "description": "Feature request to support dark mode styling on executive analytics dashboard charts and exports.",
+    "status": "Open",
+    "priority": "Low",
+    "product_area": "Reporting & Exports",
+    "labels": ["dashboard", "chart", "dark-mode", "feature"]
+  },
+  {
+    "external_key": "REP-405",
+    "summary": "Dashboard bar chart tooltip clips behind sidebar on narrow screens",
+    "description": "Hovering over leftmost bars in the analytics dashboard clips the hover tooltip behind the left navigation panel.",
+    "status": "Closed",
+    "priority": "Low",
+    "product_area": "Reporting & Exports",
+    "labels": ["chart", "dashboard", "tooltip", "ui"]
+  }
+]
